@@ -143,3 +143,9 @@ st.markdown("---")
 st.caption("Plant Disease Detection System using Deep Learning, Weather Analysis & Git Tools")
 
 
+git status
+git checkout -b feature-ui-change
+git add .
+git commit -m "updated UI text in plant disease app"
+
+
